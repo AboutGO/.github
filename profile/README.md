@@ -8,6 +8,7 @@ Go 工具与服务实现，包含媒体信息读取工具。
 - [alist](https://github.com/AboutGO/alist)
 - [ArcMD](https://github.com/AboutGO/ArcMD)
 - [gomediainfo](https://github.com/AboutGO/gomediainfo)
+- [pgx（PostgreSQL 驱动与工具）](https://github.com/AboutGO/pgx)
 
 [查看全部仓库](https://github.com/orgs/AboutGO/repositories)
 
